@@ -1,0 +1,581 @@
+{
+  "schema": 1,
+  "liveTv": {
+    "title": "LIVE TV",
+    "play": "تشغيل",
+    "suggestedTitle": "قنوات مقترحة",
+    "suggestionLimit": 6,
+    "poster": "local:stadium",
+    "previewLabel": "معاينة تجريبية",
+    "rateUs": {
+      "enabled": true,
+      "image": "local:rate",
+      "url": "https://play.google.com/store/apps/details?id=com.ysn.arena",
+      "label": "قيّم التطبيق"
+    }
+  },
+  "categories": [
+    {
+      "path": "قنوات رياضية",
+      "logo": ""
+    },
+    {
+      "path": "قنوات مغربية",
+      "logo": ""
+    },
+    {
+      "path": "قنوات إخبارية",
+      "logo": ""
+    },
+    {
+      "path": "قنوات الأفلام",
+      "logo": ""
+    },
+    {
+      "path": "قنوات الأطفال",
+      "logo": ""
+    },
+    {
+      "path": "قنوات وثائقية",
+      "logo": ""
+    }
+  ],
+  "channels": [
+    {
+      "id": "sample00",
+      "name": "beIN SPORTS 1",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein1",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample00.webm"
+        }
+      ],
+      "suggested": [
+        "sample01",
+        "sample02",
+        "sample03",
+        "sample04",
+        "sample05",
+        "sample10"
+      ]
+    },
+    {
+      "id": "sample01",
+      "name": "beIN SPORTS 2",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein2",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample01.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample02",
+      "name": "beIN SPORTS 3",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein3",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample02.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample03",
+      "name": "beIN SPORTS 4",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein4",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample03.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample04",
+      "name": "beIN SPORTS 5",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein5",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample04.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample05",
+      "name": "beIN SPORTS 6",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein6",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample05.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample10",
+      "name": "beIN SPORTS 7",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein7",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample10.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample11",
+      "name": "beIN SPORTS 8",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein8",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample11.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample12",
+      "name": "beIN SPORTS 9",
+      "category": "قنوات رياضية",
+      "color": "#542889",
+      "logo": "local:bein9",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample12.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample20",
+      "name": "MAROC 1",
+      "category": "قنوات مغربية",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample20.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample21",
+      "name": "MAROC 2",
+      "category": "قنوات مغربية",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample21.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample22",
+      "name": "MAROC 3",
+      "category": "قنوات مغربية",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample22.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample23",
+      "name": "MAROC 4",
+      "category": "قنوات مغربية",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample23.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample30",
+      "name": "NEWS 1",
+      "category": "قنوات إخبارية",
+      "color": "#1E4070",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample30.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample31",
+      "name": "NEWS 2",
+      "category": "قنوات إخبارية",
+      "color": "#1E4070",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample31.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample32",
+      "name": "NEWS 3",
+      "category": "قنوات إخبارية",
+      "color": "#1E4070",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample32.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample33",
+      "name": "NEWS 4",
+      "category": "قنوات إخبارية",
+      "color": "#1E4070",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample33.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample40",
+      "name": "CINEMA 1",
+      "category": "قنوات الأفلام",
+      "color": "#502754",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample40.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample41",
+      "name": "CINEMA 2",
+      "category": "قنوات الأفلام",
+      "color": "#502754",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample41.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample42",
+      "name": "CINEMA 3",
+      "category": "قنوات الأفلام",
+      "color": "#502754",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample42.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample43",
+      "name": "CINEMA 4",
+      "category": "قنوات الأفلام",
+      "color": "#502754",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample43.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample50",
+      "name": "KIDS 1",
+      "category": "قنوات الأطفال",
+      "color": "#0A669A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample50.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample51",
+      "name": "KIDS 2",
+      "category": "قنوات الأطفال",
+      "color": "#0A669A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample51.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample52",
+      "name": "KIDS 3",
+      "category": "قنوات الأطفال",
+      "color": "#0A669A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample52.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample60",
+      "name": "DOCS 1",
+      "category": "قنوات وثائقية",
+      "color": "#895C14",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample60.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample61",
+      "name": "DOCS 2",
+      "category": "قنوات وثائقية",
+      "color": "#895C14",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample61.webm"
+        }
+      ]
+    },
+    {
+      "id": "sample62",
+      "name": "DOCS 3",
+      "category": "قنوات وثائقية",
+      "color": "#895C14",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "معاينة محلية",
+          "type": "webm",
+          "url": "asset:///sample62.webm"
+        }
+      ]
+    },
+    {
+      "enabled": false,
+      "id": "example-edit-me",
+      "name": "قناتي",
+      "category": "قنوات رياضية",
+      "logo": "https://example.org/logo.png",
+      "poster": "https://example.org/poster.jpg",
+      "quality": "HD",
+      "suggested": [
+        "sample00",
+        "sample01",
+        "sample02"
+      ],
+      "servers": [
+        {
+          "name": "HLS",
+          "type": "hls",
+          "url": "https://example.org/live/master.m3u8"
+        },
+        {
+          "name": "MPEG-DASH",
+          "type": "dash",
+          "url": "https://example.org/live/manifest.mpd"
+        },
+        {
+          "name": "YouTube",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=REPLACE_ID1"
+        },
+        {
+          "name": "Embed",
+          "type": "embed",
+          "url": "https://example.org/embed/video"
+        },
+        {
+          "name": "M3U",
+          "type": "m3u",
+          "url": "https://example.org/channels.m3u"
+        },
+        {
+          "name": "MPEG TS",
+          "type": "ts",
+          "url": "https://example.org/live/video.ts"
+        },
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://example.org/video.mp4"
+        },
+        {
+          "name": "WebM",
+          "type": "webm",
+          "url": "https://example.org/video.webm"
+        },
+        {
+          "name": "Matroska",
+          "type": "mkv",
+          "url": "https://example.org/video.mkv"
+        },
+        {
+          "name": "Smooth Streaming",
+          "type": "ss",
+          "url": "https://example.org/channel.ism/Manifest"
+        },
+        {
+          "name": "RTSP",
+          "type": "rtsp",
+          "url": "rtsp://example.org/stream"
+        }
+      ]
+    }
+  ],
+  "worker": "https://moaad-football-api.moaad.workers.dev",
+  "publicFallback": true,
+  "refreshSeconds": 60,
+  "fixtures": [],
+  "links": [],
+  "playerPackage": "",
+  "announcement": {
+    "id": "",
+    "message": "",
+    "url": ""
+  },
+  "update": {
+    "code": 3,
+    "minimum": 1,
+    "url": ""
+  },
+  "ads": {
+    "enabled": false,
+    "banner": "ca-app-pub-3940256099942544/6300978111",
+    "interstitial": "ca-app-pub-3940256099942544/1033173712",
+    "every": 3,
+    "cooldownSeconds": 120
+  },
+  "viewType": 0,
+  "eventsOnly": false
+}
