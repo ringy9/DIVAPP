@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "liveTv": {
+    "enabled": false,
     "title": "LIVE TV",
     "play": "تشغيل",
     "suggestedTitle": "قنوات مقترحة",
