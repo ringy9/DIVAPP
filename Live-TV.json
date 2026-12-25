@@ -632,12 +632,18 @@
       "commentator": "",
       "servers": [
         {"name": "السيرفر 1", "type": "auto", "url": "https://live.notioncraft.studio/bein1/index.m3u8"},
-        {"name": "السيرفر 2", "type": "auto", "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"},
+        {"name": "السيرفر 2", "type": "auto", "url": "https://a15.kora-plus.li/live/alwan1.m3u8?token=WGObDagSQpM6j9T66fmpUcouJx4&exp=1798045610"},
         {"name": "السيرفر 3", "type": "auto", "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"}
       ]
     }
   ],
   "links": [],
+  "shareUrl": "https://play.google.com/store/apps/details?id=com.ysn.arena",
+  "serverFailover": {
+    "enabled": true,
+    "timeoutSeconds": 10,
+    "externalCheckSeconds": 4
+  },
   "playerMode": "external",
   "playerPackage": "com.ilyas.playerpro",
   "announcement": {
