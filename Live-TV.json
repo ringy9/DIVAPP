@@ -554,7 +554,7 @@
       ]
     }
   ],
-  "worker": "https://moaad-football-api.moaad.workers.dev",
+  "worker": "https://ysntv-football-proxy.hamza-ysntv-2026.workers.dev",
   "publicFallback": true,
   "refreshSeconds": 60,
   "fixtures": [],
