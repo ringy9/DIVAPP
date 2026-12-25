@@ -625,21 +625,21 @@
   },
   "fixtures": [
     {
-      "fixture_id": "REPLACE_ID",
+      "fixture_id": "1611466",
       "match_label": "اسم المباراة",
       "thumbnail": "local:stadium",
       "channel": "",
       "commentator": "",
       "servers": [
-        {"name": "السيرفر 1", "type": "auto", "url": ""},
-        {"name": "السيرفر 2", "type": "auto", "url": ""},
-        {"name": "السيرفر 3", "type": "auto", "url": ""}
+        {"name": "السيرفر 1", "type": "auto", "url": "https://live.notioncraft.studio/bein1/index.m3u8"},
+        {"name": "السيرفر 2", "type": "auto", "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"},
+        {"name": "السيرفر 3", "type": "auto", "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"}
       ]
     }
   ],
   "links": [],
-  "playerMode": "internal",
-  "playerPackage": "",
+  "playerMode": "external",
+  "playerPackage": "com.ilyas.playerpro",
   "announcement": {
     "id": "",
     "message": "",
