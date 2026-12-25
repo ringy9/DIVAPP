@@ -613,8 +613,32 @@
   "worker": "https://ysntv-football-proxy.hamza-ysntv-2026.workers.dev",
   "publicFallback": true,
   "refreshSeconds": 60,
-  "fixtures": [],
+  "defaultMatch": {
+    "enabled": true,
+    "servers": [
+      {
+        "name": "فيديو المعاينة",
+        "type": "mp4",
+        "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "fixture_id": "REPLACE_ID",
+      "match_label": "اسم المباراة",
+      "thumbnail": "local:stadium",
+      "channel": "",
+      "commentator": "",
+      "servers": [
+        {"name": "السيرفر 1", "type": "auto", "url": ""},
+        {"name": "السيرفر 2", "type": "auto", "url": ""},
+        {"name": "السيرفر 3", "type": "auto", "url": ""}
+      ]
+    }
+  ],
   "links": [],
+  "playerMode": "internal",
   "playerPackage": "",
   "announcement": {
     "id": "",
