@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "matchesTitle": "YSN TV",
   "navigation": {
     "start": "matches",
     "matches": true,
