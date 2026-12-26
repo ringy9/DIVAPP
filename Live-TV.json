@@ -1,5 +1,14 @@
 {
   "schema": 1,
+  "navigation": {
+    "start": "liveTv",
+    "matches": true,
+    "leagues": true,
+    "liveTv": true,
+    "liveEvents": true,
+    "news": true,
+    "order": ["matches", "leagues", "liveTv", "liveEvents", "news"]
+  },
   "matchPriority": {
     "liveFirst": false,
     "featuredFixtureIds": [],
