@@ -12,7 +12,7 @@
     "messageEn": "Get match schedules and football news on our channel."
   },
   "navigation": {
-    "start": "liveTv",
+    "start": "matches",
     "matches": true,
     "leagues": true,
     "liveTv": true,
