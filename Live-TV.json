@@ -4,16 +4,13 @@
   "telegramPopup": {
     "enabled": true,
     "version": 1,
-    "showOnce": true,
+    "showOnce": false,
     "url": "https://t.me/Ilyas_tv_live",
     "titleAr": "انضم إلينا على تيليجرام",
     "titleEn": "Join us on Telegram",
     "messageAr": "تابع مواعيد المباريات وآخر أخبار كرة القدم على قناتنا.",
     "messageEn": "Get match schedules and football news on our channel."
   },
-{
-  "schema": 1,
-  "matchesTitle": "YSN TV",
   "navigation": {
     "start": "liveTv",
     "matches": true,
