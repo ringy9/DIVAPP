@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "testMode": true,
+  "admob": {
+    "enabled": true,
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "interstitial": "ca-app-pub-3940256099942544/1033173712",
+    "banner": "ca-app-pub-3940256099942544/9214589741",
+    "native": "ca-app-pub-3940256099942544/2247696110",
+    "appOpen": "ca-app-pub-3940256099942544/9257395921"
+  },
+  "levelPlay": {
+    "enabled": false,
+    "appKey": "",
+    "interstitial": "",
+    "banner": "",
+    "nativeEnabled": false,
+    "nativePlacement": ""
+  },
+  "interstitial": {
+    "enabled": true,
+    "first": 1,
+    "every": 3,
+    "cooldownSeconds": 0
+  },
+  "appOpen": {
+    "onExternalPlayerReturn": true,
+    "minAwaySeconds": 1,
+    "separationSeconds": 15
+  },
+  "banner": {
+    "liveTvCategories": true
+  },
+  "native": {
+    "enabled": true,
+    "matches": true,
+    "events": true,
+    "matchPlayer": true,
+    "tvPlayer": true,
+    "channels": true,
+    "news": true,
+    "article": true,
+    "leagues": true
+  }
+}
