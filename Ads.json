@@ -41,6 +41,7 @@
     "channels": true,
     "news": true,
     "article": true,
+    "exit": true,
     "leagues": true
   }
 }
