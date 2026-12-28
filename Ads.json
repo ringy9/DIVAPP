@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "enabled": true,
+  "enabled": false,
   "testMode": true,
   "admob": {
     "enabled": true,
@@ -11,10 +11,10 @@
     "appOpen": "ca-app-pub-3940256099942544/9257395921"
   },
   "levelPlay": {
-    "enabled": false,
-    "appKey": "",
-    "interstitial": "",
-    "banner": "",
+    "enabled": true,
+    "appKey": "2b0f4d585",
+    "interstitial": "syrnyg0izrqw5n83",
+    "banner": "b13yi1opwjewf9af",
     "nativeEnabled": false,
     "nativePlacement": ""
   },
