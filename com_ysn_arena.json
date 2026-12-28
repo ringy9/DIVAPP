@@ -15,7 +15,7 @@
     "start": "matches",
     "matches": true,
     "leagues": true,
-    "liveTv": false,
+    "liveTv": true,
     "liveEvents": true,
     "news": true,
     "order": ["matches", "leagues", "liveTv", "liveEvents", "news"]
