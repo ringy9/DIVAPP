@@ -4,11 +4,11 @@
   "testMode": false,
   "admob": {
     "enabled": true,
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "interstitial": "ca-app-pub-3940256099942544/1033173712",
-    "banner": "ca-app-pub-3940256099942544/9214589741",
-    "native": "ca-app-pub-3940256099942544/2247696110",
-    "appOpen": "ca-app-pub-3940256099942544/9257395921"
+    "appId": "ca-app-pub-8787914644651926~6217272872",
+    "interstitial": "ca-app-pub-8787914644651926/1484867121",
+    "banner": "ca-app-pub-8787914644651926/1404976077",
+    "native": "ca-app-pub-8787914644651926/6523918304",
+    "appOpen": "ca-app-pub-8787914644651926/6024867035"
   },
   "levelPlay": {
     "enabled": true,
