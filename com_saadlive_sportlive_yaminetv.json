@@ -290,12 +290,12 @@
     "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-9786019404931030~7036477677",
-      "banner_id": "ca-app-pub-9786019404931030/8648942248",
-      "interstitial_id": "ca-app-pub-9786019404931030/7335860570",
-      "native_id": "ca-app-pub-9786019404931030/1069835127",
-      "app_open_id": "ca-app-pub-9786019404931030/4107062000",
-      "rewarded_id": "ca-app-pub-9786019404931030/2014864093"
+      "app_id": "ca-app-pub-8787914644651926~9262238614",
+      "banner_id": "ca-app-pub-8787914644651926/5322993600",
+      "interstitial_id": "ca-app-pub-8787914644651926/9401839415",
+      "native_id": "ca-app-pub-8787914644651926/2042224144",
+      "app_open_id": "ca-app-pub-8787914644651926/4753194149",
+      "rewarded_id": "ca-app-pub-8787914644651926/2683911496"
     },
     "max": {
       "enabled": false,
