@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "enabled": true,
-  "testMode": true,
+  "testMode": false,
   "admob": {
     "enabled": false,
     "appId": "ca-app-pub-3940256099942544~3347511713",
