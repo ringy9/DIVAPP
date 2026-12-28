@@ -4,17 +4,17 @@
   "testMode": false,
   "admob": {
     "enabled": true,
-    "appId": "ca-app-pub-8787914644651926~6217272872",
-    "interstitial": "ca-app-pub-8787914644651926/1484867121",
-    "banner": "ca-app-pub-8787914644651926/1404976077",
-    "native": "ca-app-pub-8787914644651926/6523918304",
-    "appOpen": "ca-app-pub-8787914644651926/6024867035"
+    "appId": "ca-app-pub-9786019404931030~8395224598",
+    "interstitial": "ca-app-pub-9786019404931030/2903224760",
+    "banner": "ca-app-pub-9786019404931030/1829816240",
+    "native": "ca-app-pub-9786019404931030/9732356999",
+    "appOpen": "ca-app-pub-9786019404931030/8360012683"
   },
   "levelPlay": {
     "enabled": true,
-    "appKey": "2b0f4d585",
-    "interstitial": "syrnyg0izrqw5n83",
-    "banner": "b13yi1opwjewf9af",
+    "appKey": "27a27131d",
+    "interstitial": "17xhrw3tdj7txq6d",
+    "banner": "xez076xjj7pyzlek",
     "nativeEnabled": false,
     "nativePlacement": ""
   },
