@@ -22,7 +22,7 @@
     "enabled": true,
     "first": 1,
     "every": 3,
-    "cooldownSeconds": 0
+    "cooldownSeconds": 10
   },
   "appOpen": {
     "onExternalPlayerReturn": true,
