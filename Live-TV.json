@@ -2,7 +2,7 @@
   "schema": 1,
   "matchesTitle": "YSN TV",
   "telegramPopup": {
-    "enabled": true,
+    "enabled": false,
     "version": 1,
     "showOnce": false,
     "url": "https://t.me/Ilyas_tv_live",
@@ -15,7 +15,7 @@
     "start": "matches",
     "matches": true,
     "leagues": true,
-    "liveTv": true,
+    "liveTv": false,
     "liveEvents": true,
     "news": true,
     "order": ["matches", "leagues", "liveTv", "liveEvents", "news"]
@@ -121,7 +121,7 @@
       "logo": ""
     },
     {
-      "path": "MBC CHANNELS",
+      "path": "Mdc CHANNELS",
       "logo": ""
     },
     {
