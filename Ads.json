@@ -21,7 +21,7 @@
   "interstitial": {
     "enabled": true,
     "first": 1,
-    "every": 3,
+    "every": 5,
     "cooldownSeconds": 10
   },
   "appOpen": {
